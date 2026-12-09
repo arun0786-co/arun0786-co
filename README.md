@@ -1,9 +1,9 @@
 # arun
 
 dual degree student (b.tech cse + ms by research) at iiit hyderabad, and undergraduate
-researcher at cvit with prof. p. j. narayanan. i like finding out how things work by
-building them from scratch and measuring them against the real thing: gpu kernels against
-cublas and nccl, a serving engine against hugging face, a raft store under simulated faults.
+researcher at cvit. i like finding out how things work by building them from scratch and
+measuring them against the real thing: gpu kernels against cublas and nccl, a serving
+engine against hugging face, a raft store under simulated faults.
 
 ## research
 
